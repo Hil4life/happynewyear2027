@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hello, 2027! | A Fresh Beginning</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <canvas id="fireworks"></canvas>
+    <canvas id="sparks"></canvas>
+    <!-- MUSIC -->
+    <audio id="backgroundMusic" loop>
+        <source src="./assets/music/jireh.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicButton">
+        ♫ Music
+    </button>
+
+    
+<!-- SCREEN 1: GRAND 2027 ENTRANCE -->
+
+<section class="screen active" id="welcomeScreen">
+
+    <div class="welcome-content">
+
+        <p class="eyebrow grand-label">
+            THE FUTURE STARTS NOW
+        </p>
+
+        <div class="year-stage">
+            <div class="year-light"></div>
+
+            <h1 class="grand-year">
+                2027
+            </h1>
+        </div>
+
+        <div class="gold-line"></div>
+
+        <p class="welcome-message grand-message">
+            A New Year. A Fresh Beginning.<br>
+            Endless Possibilities.
+        </p>
+
+        <button class="gold-button entrance-button"
+            onclick="showScreen('messageScreen')">
+            ENTER THE NEW YEAR
+            <span>→</span>
+        </button>
+
+        <p class="bottom-note">
+            Here's to everything beautiful yet to come.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+    <!-- SCREEN 2: NEW YEAR MESSAGE -->
+    <section class="screen" id="messageScreen">
+
+        <div class="content-wrapper">
+
+            <p class="eyebrow">A MOMENT TO REFLECT</p>
+
+            <h2>
+                Another year,
+                <span>another chance.</span>
+            </h2>
+
+            <div class="gold-line"></div>
+
+            <p class="main-message">
+                As the calendar turns and a new chapter unfolds,
+                may we leave behind everything that weighed us down
+                and carry forward everything that made us stronger.
+            </p>
+
+            <p class="main-message">
+                May this year bring fresh opportunities,
+                unexpected blessings, beautiful memories
+                and countless reasons to smile.
+            </p>
+
+            <button class="gold-button" onclick="showScreen('wishesScreen')">
+                There's More
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 3: NEW YEAR WISHES -->
+    <section class="screen" id="wishesScreen">
+
+        <div class="content-wrapper">
+
+            <p class="eyebrow">OUR WISHES FOR 2027</p>
+
+            <h2>
+                May this year
+                <span>be beautiful.</span>
+            </h2>
+
+            <div class="wishes-grid">
+
+                <div class="wish">
+                    <span>✧</span>
+                    <h3>Happiness</h3>
+                    <p>More laughter, joy and beautiful moments.</p>
+                </div>
+
+                <div class="wish">
+                    <span>✧</span>
+                    <h3>Good Health</h3>
+                    <p>Strength, peace and wellness every day.</p>
+                </div>
+
+                <div class="wish">
+                    <span>✧</span>
+                    <h3>Success</h3>
+                    <p>New opportunities and dreams fulfilled.</p>
+                </div>
+
+                <div class="wish">
+                    <span>✧</span>
+                    <h3>Abundance</h3>
+                    <p>Overflowing blessings and prosperity.</p>
+                </div>
+
+            </div>
+
+            <button class="gold-button" onclick="showScreen('endingScreen')">
+                Make A Wish
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 4: ENDING -->
+    <section class="screen" id="endingScreen">
+
+        <div class="ending-content">
+
+            <p class="eyebrow">THE JOURNEY CONTINUES</p>
+
+            <h1 class="ending-year">2027</h1>
+
+            <h2>Happy New Year!</h2>
+
+            <div class="gold-line"></div>
+
+            <p class="ending-message">
+                May your days be brighter,
+                your dreams bigger,
+                your heart lighter,
+                and your year unforgettable.
+            </p>
+
+            <h3 class="signature">
+                Cheers to new beginnings!
+            </h3>
+
+            <button class="gold-button" onclick="showScreen('welcomeScreen')">
+                ↻ Experience Again
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
